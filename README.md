@@ -44,7 +44,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,c,java,cs,js,ruby,html,css&theme=dark" alt="Python, C++, C, Java, C#, JavaScript, Ruby, HTML, CSS"><br>
-  <img src="https://skillicons.dev/icons?i=ros,unity,opengl,rails,postgres,docker,linux,bash,git&theme=dark" alt="ROS, Unity, OpenGL, Rails, PostgreSQL, Docker, Linux, Bash, Git">
+  <img src="https://skillicons.dev/icons?i=ros,unity,rails,postgres,docker,linux,bash,git&theme=dark" alt="ROS, Unity, Rails, PostgreSQL, Docker, Linux, Bash, Git">
 </p>
 
 ### 🐍 Contributions
